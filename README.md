@@ -1,13 +1,8 @@
 # ensayo_api_php_puro
 
-Claro Jose 🙌. Te armo un argumento para un archivo **README.md** que documente el backend que te organicé, explicando el objetivo, la estructura y cómo usarlo.
-
----
-
 # 📝 Proyecto Backend – Mesa de Ayuda (PHP + PDO)
 
-Este proyecto es un **backend en PHP puro** diseñado como base para una aplicación de **mesa de ayuda**.
-El sistema permite registrar, consultar, actualizar y eliminar usuarios, y está pensado para escalar fácilmente hacia la gestión de **tickets de soporte técnico**, incluyendo priorización, asignación, seguimiento y cierre de incidencias.
+Este proyecto es un **backend en PHP puro**
 
 El backend se conecta a una base de datos **MySQL** utilizando **PDO** y sigue una arquitectura modular con separación de responsabilidades:
 
